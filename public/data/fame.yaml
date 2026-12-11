@@ -600,6 +600,12 @@ events:
     winner: Askadoodle
     youtube: bxIYjMaO6uA
   # roundhorsin dump
+  - date: 2025/07/26
+    name: "Roundhorsin 36: 40 kmh Electric Scooter with Broken Handlebar"
+    challonge: roundhorsin36
+    entrants: 11
+    winner: TableLol
+    youtube: D7JykB_nvpc
   - date: 2025/02/22
     name: "Roundhorsin 31"
     challonge: roundhorsin31
@@ -607,25 +613,25 @@ events:
     winner: JoRo
     youtube: h1HcVHjXvqQ 
   - date: 2025/03/29
-    name: "Roundhorsin 32"
+    name: "Roundhorsin 32: The Fast and the Frenzy"
     challonge: roundhorsin32
     entrants: 6
     winner: Meep
     youtube: ZbE6fH8Ks78
   - date: 2025/04/26
-    name: "Roundhorsin 33"
+    name: "Roundhorsin 33: Bloom of Power"
     challonge: roundhorsin33
     entrants: 10
     winner: TableLOL
     youtube: naybDsQGf6Q
   - date: 2025/05/31
-    name: "Roundhorsin 34"
+    name: "Roundhorsin 34: Containment Breach"
     challonge: roundhorsin34
     entrants: 8
     winner: TableLOL
     youtube: 1vMLm9xY8RU 
   - date: 2025/07/05
-    name: "Roundhorsin 35"
+    name: "Roundhorsin 35: Double Down"
     challonge: roundhorsin35
     entrants: 8
     winner: TableLOL
@@ -1947,7 +1953,7 @@ events:
   - date: 2023/02/18
     name: ROUNDHORSIN 9 I THINK
     entrants: 10
-    winner: decaying
+    winner: decaying (JoRo)
     challonge: roundhorsin9
     youtube: apVtXLzB5Ig
   - date: 2023/01/15
