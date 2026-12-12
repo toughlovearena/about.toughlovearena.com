@@ -2,11 +2,17 @@
 ---
 events:
   # recent
+  - date: 2026/12/11
+    name: "Tough Love Gauntlet #283"
+    challonge: ToughLoveGauntlet283
+    entrants: 7
+    winner: Savory Buns
   - date: 2026/12/04
     name: "Tough Love Gauntlet #282"
     challonge: ToughLoveGauntlet282
     entrants: 7
     winner: SquidSlash
+    youtube: 6_OdtWw9MFE
   - date: 2026/11/27
     name: "Tough Love Gauntlet #281"
     challonge: ToughLoveGauntlet281
