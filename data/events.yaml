@@ -714,6 +714,10 @@ events:
         challonge: ToughLoveGauntlet283
         when:
           - date: 2026/12/11
+      - title: Tough Love Gauntlet 284
+        challonge: ToughLoveGauntlet284
+        when:
+          - date: 2026/12/18
   - title: TLA Birthday Tournament
     description: Official tournament! Join to earn exclusive skins for your account! Details in the Challonge
     type: tournament
