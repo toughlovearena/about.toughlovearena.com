@@ -2,11 +2,17 @@
 ---
 events:
   # recent
+  - date: 2026/12/18
+    name: "Tough Love Gauntlet #284"
+    challonge: ToughLoveGauntlet284
+    entrants: 4
+    winner: Aqua Fortis
   - date: 2026/12/11
     name: "Tough Love Gauntlet #283"
     challonge: ToughLoveGauntlet283
     entrants: 7
     winner: Savory Buns
+    youtube: Fs-Vjkg7ENk
   - date: 2026/12/04
     name: "Tough Love Gauntlet #282"
     challonge: ToughLoveGauntlet282
